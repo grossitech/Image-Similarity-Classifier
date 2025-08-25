@@ -43,7 +43,7 @@ O projeto assume a seguinte estrutura de dataset, que deve ser colocada no seu G
 ```
 Image-Similarity-Classifier/
 ├── Image_Similarity_Classifier.ipynb  # O notebook principal do Colab
-├── dataset/                           # (No seu Google Drive) Pasta raiz do dataset
+├── dataset/                           # Dataset de exemplo
 │   ├── train/
 │   │   ├── watch/
 │   │   │   ├── 001.jpg

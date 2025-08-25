@@ -43,7 +43,7 @@ The project assumes the following dataset structure, which should be placed in y
 ```
 Image-Similarity-Classifier/
 ├── Image_Similarity_Classifier.ipynb  # The main Colab notebook
-├── dataset/                           # (On your Google Drive) Root folder for the dataset
+├── dataset/                           # Example dataset
 │   ├── train/
 │   │   ├── watch/
 │   │   │   ├── 001.jpg
